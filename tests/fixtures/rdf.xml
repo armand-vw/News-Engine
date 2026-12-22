@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns="http://purl.org/rss/1.0/"
+>
+  <channel rdf:about="https://example.de/rss">
+    <title>Example RDF Feed</title>
+    <link>https://example.de</link>
+    <description>Example RDF channel</description>
+  </channel>
+  <item rdf:about="https://example.de/story/transport">
+    <title>Germany unveils national rail expansion plan</title>
+    <link>https://example.de/story/transport</link>
+    <description>The transport ministry says the plan will connect smaller cities.</description>
+    <dc:date>2026-12-22T08:00:00Z</dc:date>
+  </item>
+</rdf:RDF>

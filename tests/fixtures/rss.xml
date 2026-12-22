@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Example News</title>
+    <link>https://example.com</link>
+    <description>Example feed</description>
+    <item>
+      <title>World leaders meet for climate talks in Paris</title>
+      <link>https://www.example.com/news/climate-talks?utm_source=rss&amp;id=7</link>
+      <description><![CDATA[<p>Leaders from <b>Europe</b> and India gather in Paris for talks on emissions.</p>]]></description>
+      <pubDate>Mon, 22 Dec 2026 10:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.example.com/news/climate-talks</guid>
+    </item>
+    <item>
+      <title>Markets steady as central banks weigh rate cuts</title>
+      <guid isPermaLink="true">https://www.example.com/news/markets-steady</guid>
+      <description>Investors look ahead to policy decisions in Washington and Frankfurt.</description>
+      <pubDate>Mon, 22 Dec 2026 09:15:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

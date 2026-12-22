@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Example Atom Feed</title>
+  <id>tag:example.org,2026:feed</id>
+  <updated>2026-12-22T10:00:00Z</updated>
+  <entry>
+    <title>Ukraine ceasefire talks resume in Geneva</title>
+    <link rel="alternate" href="https://example.org/atom/ukraine-talks"/>
+    <id>tag:example.org,2026:ukraine-talks</id>
+    <published>2026-12-22T09:30:00Z</published>
+    <summary type="html">&lt;p&gt;Diplomats meet in Switzerland to discuss a ceasefire framework.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>New telescope captures distant galaxy</title>
+    <link rel="alternate" href="https://example.org/atom/telescope"/>
+    <id>tag:example.org,2026:telescope</id>
+    <published>2026-12-22T08:45:00Z</published>
+    <summary>Astronomers release the first images from the new instrument.</summary>
+  </entry>
+</feed>
